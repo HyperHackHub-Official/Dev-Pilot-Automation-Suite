@@ -30,6 +30,7 @@ echo ""
 
 echo -e "${YELLOW}1.${NC} Create One EC2 Instance "
 echo -e "${YELLOW}2.${NC} Create Multiple EC2 Instance "
+echo -e "${YELLOW}3.${NC} Create a VPC "
 echo -e "${YELLOW}6.${NC} Back to main menu "
 
 echo ""
@@ -49,6 +50,12 @@ elif [ "$ans" = "2" ]; then
 
 
         bash templates/terraform/multi-ec2.sh
+
+
+elif [ "$ans" = "3" ]; then
+
+
+        bash templates/terraform/vpc.sh
 
 
 elif [ "$ans" = "6" ]; then
