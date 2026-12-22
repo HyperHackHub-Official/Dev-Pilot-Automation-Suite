@@ -28,6 +28,7 @@ echo " ====================================================================="
 
 echo ""
 
+echo -e "${YELLOW}1.${NC} Create One EC2 Instance "
 echo -e "${YELLOW}6.${NC} Back to main menu "
 
 echo ""
@@ -35,6 +36,12 @@ echo ""
 read -p " Please Choose one option to proceed : " ans
 
 echo ""
+
+
+if [ "$ans" = "1" ]; then
+
+
+	bash templates/terraform/ec2.sh
 
 
 elif [ "$ans" = "6" ]; then
