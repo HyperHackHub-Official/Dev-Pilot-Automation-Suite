@@ -32,6 +32,7 @@ echo -e "${YELLOW}1.${NC} Create One EC2 Instance "
 echo -e "${YELLOW}2.${NC} Create Multiple EC2 Instance "
 echo -e "${YELLOW}3.${NC} Create a VPC "
 echo -e "${YELLOW}4.${NC} Create an S3 Bucket "
+echo -e "${YELLOW}5.${NC} Generate complete Infrastructure "
 echo -e "${YELLOW}6.${NC} Back to main menu "
 
 echo ""
@@ -63,6 +64,12 @@ elif [ "$ans" = "4" ]; then
 
 
         bash templates/terraform/s3.sh
+
+
+elif [ "$ans" = "5" ]; then
+
+
+        bash templates/terraform/terra-infra.sh
 
 
 elif [ "$ans" = "6" ]; then
