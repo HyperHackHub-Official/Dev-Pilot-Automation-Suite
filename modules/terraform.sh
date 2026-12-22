@@ -29,6 +29,7 @@ echo " ====================================================================="
 echo ""
 
 echo -e "${YELLOW}1.${NC} Create One EC2 Instance "
+echo -e "${YELLOW}2.${NC} Create Multiple EC2 Instance "
 echo -e "${YELLOW}6.${NC} Back to main menu "
 
 echo ""
@@ -42,6 +43,12 @@ if [ "$ans" = "1" ]; then
 
 
 	bash templates/terraform/ec2.sh
+
+
+elif [ "$ans" = "2" ]; then
+
+
+        bash templates/terraform/multi-ec2.sh
 
 
 elif [ "$ans" = "6" ]; then
